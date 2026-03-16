@@ -1,0 +1,8 @@
+im:
+To study the basic features of Python programming, including variables, data types, operators, user input, conditional statements, and functions, and to implement simple programs such as arithmetic operations, area calculation, and a basic calculator.
+
+Theory:
+Python is a high-level, interpreted programming language known for its simplicity and readability. It supports different data types such as integers, floating-point numbers, strings, and boolean values. Variables are used to store data values, and built-in functions like print() and input() allow interaction with the user. Python also provides various operators for performing arithmetic operations such as addition, subtraction, multiplication, division, and exponentiation. Conditional statements like if-else help in decision-making within programs. Additionally, Python allows the use of libraries such as the math module to perform mathematical calculations like logarithms and area of a circle. Functions can be created to organize code and perform repeated tasks efficiently, as demonstrated through the implementation of a simple calculator program.
+
+Conclusion:
+This experiment helped in understanding the fundamental concepts of Python programming. It demonstrated how variables, data types, operators, conditional statements, and functions can be used to build simple programs. The implementation of arithmetic operations, mathematical calculations, and a calculator program showed how Python can effectively handle user input and perform logical operations, making it a powerful tool for programming and data-related tasks.
